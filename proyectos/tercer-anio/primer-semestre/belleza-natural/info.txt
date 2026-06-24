@@ -1,0 +1,1 @@
+Aplicacion Flutter creada como evaluacion practica. Presenta una galeria de naturaleza con recursos locales y remotos, imagenes aleatorias, navegacion entre pantallas, perfil del explorador y una interfaz adaptada al formato movil.

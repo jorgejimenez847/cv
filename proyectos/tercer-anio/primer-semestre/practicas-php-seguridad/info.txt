@@ -1,0 +1,1 @@
+Coleccion progresiva de practicas PHP sobre programacion orientada a objetos, formularios, peticiones HTTP, sanitizacion, validacion, prevencion de XSS, sesiones y cifrado de contraseñas con bcrypt. Incluye el informe del laboratorio de sesiones y autenticacion.

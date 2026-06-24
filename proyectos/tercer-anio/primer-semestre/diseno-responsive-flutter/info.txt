@@ -1,0 +1,1 @@
+Ejercicio de diseño responsive en Flutter que adapta automaticamente la cantidad de tarjetas, columnas, colores y distribucion para vistas de movil, tableta y escritorio mediante MediaQuery y LayoutBuilder.

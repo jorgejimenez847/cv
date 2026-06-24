@@ -1,0 +1,1 @@
+Juego móvil en desarrollo creado con Flutter y Dart. Neon Dodge utiliza una estética de neón e incorpora movimiento, obstáculos y sistemas de juego que continúan evolucionando. El proyecto completo todavía no se incluye como descarga en el portafolio debido a su tamaño.

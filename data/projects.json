@@ -1,0 +1,476 @@
+{
+  "groups": [
+    {
+      "id": "1_1",
+      "title": "Primer año – Primer semestre",
+      "description": "Trabajos de la materia Desarrollo de Software I, con ejercicios y parciales de programación básica.",
+      "folder": "proyectos/primero-anio/primer-semestre",
+      "projects": [
+        {
+          "name": "Desarrollo de Software I – ejercicios y parciales",
+          "folderName": "desarrollo-de-software-I",
+          "semester": "Primer año – Primer semestre",
+          "tech": [
+            "Algoritmos",
+            "Lógica de programación"
+          ],
+          "status": "Completado",
+          "printSummary": "Colección de cinco trabajos en PSeInt y C++ orientados al dominio de funciones, condicionales, validación de entradas y procesamiento de vectores. Cada solución incluye código, ejecución y pruebas de escritorio con distintos juegos de datos.",
+          "printDetails": [
+            "Funciones geométricas: cálculo del área y perímetro de triángulos, pentágonos y trapecios mediante funciones separadas, implementadas tanto en pseudocódigo como en C++.",
+            "Operaciones con cinco valores: comparación de números, cálculo condicionado de promedios y producto de valores, además de una función independiente para elevar números al cubo.",
+            "Evaluación de resultados: suma de tres números con comprobación de múltiplos de dos y cálculo del promedio de tres notas para asignar una calificación final de A a F.",
+            "Parcial Gacha Regalón: simulación de recompensas para un videojuego que valida fechas y combina condiciones de día y mes para asignar créditos, refuerzos, naves y premios especiales.",
+            "Parcial de vectores: lectura de veinte caracteres para contar vocales, consonantes y letras específicas, buscar la frecuencia de una letra indicada y calcular porcentajes dentro del arreglo."
+          ],
+          "openFile": "Parcial #2.pdf",
+          "download": "archivos.zip"
+        }
+      ]
+    },
+    {
+      "id": "1_2",
+      "title": "Primer año – Segundo semestre",
+      "description": "Laboratorios y parciales de Estructura de Datos I.",
+      "folder": "proyectos/primero-anio/segundo-semestre",
+      "projects": [
+        {
+          "name": "Estructura de Datos I – laboratorios y parciales",
+          "folderName": "estructura-de-datos-I",
+          "semester": "Primer año – Segundo semestre",
+          "tech": [
+            "Arreglos",
+            "Listas",
+            "Pilas y colas"
+          ],
+          "status": "Completado",
+          "printSummary": "Serie de laboratorios en Java que recorre las estructuras fundamentales para organizar, transformar y consultar información en memoria. Incluye implementaciones, análisis escritos, diagramas y evaluaciones prácticas.",
+          "printDetails": [
+            "Arreglos: creación, recorrido, actualización de posiciones y generación de valores mediante bucles, incluyendo el uso de la propiedad length.",
+            "Ordenamiento y búsqueda: implementación paso a paso de selección, inserción y burbuja, seguida de ordenamiento y búsqueda binaria con Arrays.",
+            "Matrices: consulta de notas y ciudades, determinación de dimensiones y construcción dinámica de una matriz cuyos valores se elevan al cubo para localizar sus celdas centrales.",
+            "Listas enlazadas: construcción de nodos y una lista simple capaz de insertar al inicio o al final, listar elementos y eliminar valores controlando listas vacías y elementos inexistentes.",
+            "Tuplas con JavaTuples: comparación con arreglos, uso de Pair y Triplet, acceso a campos, inmutabilidad, reemplazo mediante setAtX y ampliación de tuplas sin modificar el objeto original.",
+            "Pilas: representación LIFO, eliminación y reinserción de elementos con pop y push, consulta con peek y búsqueda de posiciones.",
+            "Colas: representación FIFO, eliminación ordenada, inserción de elementos, consulta de tamaño y estado, uso de LinkedList y estudio de colas de prioridad.",
+            "Recursividad: identificación del caso base, condición de terminación y recursividad directa o indirecta, junto con sus ventajas, costos de memoria y comparación con soluciones iterativas.",
+            "Evaluación final: resolución de situaciones sobre desbordamiento de pilas, manipulación de tuplas y seguimiento de llamadas recursivas."
+          ],
+          "openFile": "Estructura de Datos - Parcial #3.pdf",
+          "download": "archivos.zip"
+        }
+      ]
+    },
+    {
+      "id": "2_1",
+      "title": "Segundo año – Primer semestre",
+      "description": "Evaluaciones de Desarrollo de Software III y laboratorios de Estructura de Datos II.",
+      "folder": "proyectos/segundo-anio/primer-semestre",
+      "projects": [
+        {
+          "name": "Desarrollo de Software III – exámenes y ejercicios",
+          "folderName": "desarrollo-de-software-III",
+          "semester": "Segundo año – Primer semestre",
+          "tech": [
+            "Análisis de requerimientos",
+            "Diseño de software"
+          ],
+          "status": "Completado",
+          "printSummary": "Conjunto de ejercicios y evaluaciones en Java enfocados en resolución de problemas, interfaces gráficas, persistencia en MySQL y prototipos administrativos conectados a bases de datos.",
+          "printDetails": [
+            "Ejercicio práctico 1: conversión de horas de formato 24 a 12 horas, interpretación de números romanos, calculadora de límite de crédito y búsqueda del mayor valor entre diez entradas.",
+            "Ejercicio práctico 2: calculadora con interfaz gráfica, botones funcionales, pruebas de operación y elaboración de una factura por el servicio de desarrollo.",
+            "Ejercicio práctico 3: sistema de recargas para tres compañías telefónicas mediante clases independientes, validación y confirmación de números, manejo de pagos, mensajes de aprobación y operaciones CRUD sobre números almacenados en MySQL.",
+            "Examen parcial MULTIKAFE: prototipo gráfico para registrar, consultar, filtrar, modificar y eliminar gastos diarios, quincenales y mensuales de dos sucursales, con validación de campos y propuesta de replicación de datos.",
+            "Examen final IBARRASA: sistema CRUD para materiales y cotizaciones de varias sucursales; calcula costos en tiempo real, permite incorporar materiales no registrados, genera documentos PDF y almacena la información en una base de datos."
+          ],
+          "openFile": "Desarrollo de Software III - Examen Final.pdf",
+          "download": "archivos.zip"
+        },
+        {
+          "name": "Estructura de Datos II – laboratorios y parciales",
+          "folderName": "estructura-de-datos-II",
+          "semester": "Segundo año – Primer semestre",
+          "tech": [
+            "Árboles",
+            "Grafos",
+            "Estructuras dinámicas"
+          ],
+          "status": "Completado",
+          "printSummary": "Portafolio de laboratorios y parciales dedicado a estructuras jerárquicas, grafos y algoritmos de ordenamiento y búsqueda. Los trabajos incluyen construcción manual, matrices, recorridos, análisis de complejidad y modificaciones de código Java.",
+          "printDetails": [
+            "Árboles generales y binarios: identificación de raíz, niveles, altura, grados, padres, hijos y hojas; conversión de árboles generales a binarios y representación de memoria.",
+            "Recorridos y mantenimiento de árboles: preorden, inorden y postorden, inserción y eliminación de nodos, sustitución de la raíz y análisis de árboles balanceados mediante rotaciones y estructuras AVL o rojo-negro.",
+            "Heaps y Huffman: inserción y eliminación en max-heaps, reorganización de la raíz, construcción de árboles de expresión y codificación Huffman con cálculo de camino ponderado para compresión sin pérdida.",
+            "Grafos: elaboración de matrices y listas de adyacencia, identificación de nodos, aristas, arcos, caminos, pesos y conectividad en escenarios de redes, logística y rutas.",
+            "Caminos y cierre transitivo: aplicación de Dijkstra para rutas mínimas y de Warshall para determinar accesibilidad entre nodos, incluyendo el análisis de nodos fundamentales cuya eliminación desconecta el grafo.",
+            "Recorridos de grafos: ejecución de búsqueda en anchura y profundidad, construcción de los árboles resultantes y aplicación a puntos de entrega y análisis de redes.",
+            "Ordenamientos: desarrollo manual de inserción, burbuja, árbol binario, Quicksort y Heapsort; comparación mediante notación Big O y selección del método según tamaño y estado inicial de los datos.",
+            "Búsqueda: búsqueda binaria sobre arreglos previamente ordenados y estudio del algoritmo Knuth-Morris-Pratt para localizar patrones de texto sin repetir comparaciones.",
+            "Tres parciales integradores: evaluación de árboles, heaps, Huffman, grafos, Dijkstra, Warshall, ordenamientos, complejidad y búsquedas mediante ejercicios desarrollados paso a paso."
+          ],
+          "openFile": "Estructura de Datos II - Parcial 3.pdf",
+          "download": "archivos.zip"
+        }
+      ]
+    },
+    {
+      "id": "2_2",
+      "title": "Segundo año – Segundo semestre",
+      "description": "Proyectos web desarrollados en la materia Desarrollo de Software IV.",
+      "folder": "proyectos/segundo-anio/segundo-semestre/desarrollo-de-software-IV",
+      "projects": [
+        {
+          "name": "Sitio web CEL (Centro de Lenguas)",
+          "folderName": "CEL_website",
+          "semester": "Segundo año – Segundo semestre",
+          "tech": [
+            "HTML",
+            "CSS",
+            "JavaScript"
+          ],
+          "status": "Completado",
+          "printSummary": "Sitio informativo multipágina para un centro de enseñanza de idiomas, diseñado para organizar su oferta académica y facilitar el acceso de estudiantes a horarios, servicios y canales de contacto.",
+          "printDetails": [
+            "Página de inicio con presentación institucional y acceso directo al catálogo de cursos.",
+            "Sección de cursos para idiomas y formación especializada, incluyendo inglés comercial para empresas.",
+            "Página de horarios para consultar la distribución de clases.",
+            "Sección de servicios con modalidades presenciales y en línea.",
+            "Páginas independientes de misión, visión y contacto, con dirección, teléfono, correo y espacio para ubicación.",
+            "Navegación común entre todas las páginas, diseño visual reutilizable y script para restringir selección, copia y menú contextual."
+          ],
+          "openFile": "index.html",
+          "download": "CEL_website.zip"
+        },
+        {
+          "name": "Sistema web Chino's Café",
+          "folderName": "chinoscafe",
+          "semester": "Segundo año – Segundo semestre",
+          "tech": [
+            "PHP",
+            "MySQL",
+            "HTML",
+            "CSS"
+          ],
+          "status": "Completado",
+          "printSummary": "Aplicación administrativa para una cafetería con autenticación, inventario, proveedores, ventas y facturación. El sistema utiliza una base relacional y actualiza existencias como parte de cada transacción.",
+          "printDetails": [
+            "Autenticación por sesión con creación controlada del primer administrador, contraseñas almacenadas mediante hash y protección de las páginas internas.",
+            "Panel principal con conteo de productos y proveedores, total acumulado de ventas y alerta visual de artículos con bajo inventario.",
+            "Gestión de productos con código, proveedor, precio, existencia y descripción; permite buscar, registrar, editar y eliminar.",
+            "Registro y consulta de proveedores con nombre, teléfono, correo y dirección.",
+            "Proceso de venta con múltiples productos, cantidades dinámicas, validación de stock y transacción SQL para evitar registros parciales.",
+            "Descuento automático de inventario, almacenamiento de la venta y sus líneas de detalle, numeración de factura y consulta de ventas recientes.",
+            "Factura final con cliente, responsable, fecha, productos, cantidades, precios, subtotales y total.",
+            "Esquema MySQL relacionado para usuarios, proveedores, productos, ventas, detalles de venta y mensajes de contacto.",
+            "El portafolio conserva una versión preparada para entorno virtual y una copia de trabajo local del sistema."
+          ],
+          "openFile": "index.php",
+          "download": "chinoscafe.zip"
+        },
+        {
+          "name": "Sistema web Chino's Café (copia)",
+          "folderName": "chinoscafe copy",
+          "semester": "Segundo año – Segundo semestre",
+          "tech": [
+            "PHP",
+            "MySQL",
+            "HTML",
+            "CSS"
+          ],
+          "status": "Completado",
+          "download": "chinoscafe copy.zip"
+        },
+        {
+          "name": "Portal de diplomados",
+          "folderName": "DiplomadosWeb",
+          "semester": "Segundo año – Segundo semestre",
+          "tech": [
+            "HTML",
+            "CSS"
+          ],
+          "status": "Completado",
+          "printSummary": "Portal académico para organizar dos programas de diplomado y presentar sus módulos como una ruta de consulta y descarga de materiales.",
+          "printDetails": [
+            "Página principal con acceso separado al Diplomado en Gobernabilidad, Gerencia Política y Gestión Pública y al Diplomado en Liderazgo para la Transformación.",
+            "Primer diplomado organizado en tres módulos: gobernabilidad y gerencia política, gerencia técnico-financiera y gerencia social.",
+            "Segundo diplomado organizado en diez módulos sobre liderazgo, desarrollo personal, emprendimiento, formulación de proyectos, derechos humanos, entorno regional, comunicación, sostenibilidad, financiamiento y resolución de conflictos.",
+            "Enlaces de descarga para los materiales PDF de cada módulo y navegación cruzada entre ambos programas.",
+            "Diseño estático reutilizable con identidad institucional, encabezados, secciones y botones de acceso."
+          ],
+          "openFile": "index.html",
+          "download": "DiplomadosWeb.zip"
+        },
+        {
+          "name": "Sitio web de municipio",
+          "folderName": "municipio-web",
+          "semester": "Segundo año – Segundo semestre",
+          "tech": [
+            "HTML",
+            "CSS"
+          ],
+          "status": "Completado",
+          "printSummary": "Sitio institucional del Municipio de Alanje que organiza información pública, servicios y canales de atención en páginas temáticas accesibles desde una navegación común.",
+          "printDetails": [
+            "Inicio con presentación de la comunidad, compromiso institucional y enfoque en transparencia, desarrollo e innovación.",
+            "Reseña histórica sobre el crecimiento administrativo, cultural, agrícola y comercial del distrito.",
+            "Misión y visión centradas en servicios públicos, participación ciudadana, sostenibilidad, inclusión y uso de tecnología.",
+            "Catálogo de trámites, permisos, registros e impuestos, acompañado de información sobre ventanilla única y proyectos comunitarios.",
+            "Descripción de los departamentos de Tesorería, Compras, Caja, Bienes Patrimoniales, Ingeniería, Alcaldía y TIC.",
+            "Sección dirigida a ciudadanos y empresas con testimonios y explicación de la relación del municipio con la comunidad.",
+            "Página de contacto con formulario, dirección, teléfono y correo institucional.",
+            "El material incluye una segunda versión de maquetación utilizada para comparar y ajustar la presentación del mismo contenido."
+          ],
+          "openFile": "index.html",
+          "download": "municipio-web.zip"
+        },
+        {
+          "name": "Sitio web de municipio (versión alternativa)",
+          "folderName": "municipio-web-OTRO",
+          "semester": "Segundo año – Segundo semestre",
+          "tech": [
+            "HTML",
+            "CSS"
+          ],
+          "status": "Completado",
+          "download": "municipio-web-OTRO.zip"
+        },
+        {
+          "name": "Sistema de gestión Nibarra",
+          "folderName": "proyecto_nibarra",
+          "semester": "Segundo año – Segundo semestre",
+          "tech": [
+            "PHP",
+            "MySQL",
+            "JavaScript"
+          ],
+          "status": "Completado",
+          "printSummary": "Sistema de seguimiento de equipos y mantenimientos que centraliza ingresos, costos, estados, fechas y progreso, con visualizaciones operativas para técnicos y administradores.",
+          "printDetails": [
+            "Inicio de sesión y control de acceso por usuario y rol.",
+            "Dashboard con total de equipos, trabajos pendientes, revisiones, tareas terminadas, último registro y actividad reciente.",
+            "CRUD de equipos con fechas de ingreso y salida, marca, serie, servicio, mantenimiento preventivo, predictivo o correctivo, costos, observaciones y progreso de 0 a 100%.",
+            "Estados operativos de por hacer, espera de material, en revisión y terminada, incluyendo registro del material pendiente dentro de las observaciones.",
+            "Tablero tipo Kanban que agrupa los equipos por estado y muestra barras de progreso.",
+            "Calendario mensual que representa fechas de ingreso y salida, periodos de mantenimiento, trabajos terminados y detalles emergentes.",
+            "Replicación de altas, modificaciones y eliminaciones desde la base local hacia una base remota mediante operaciones preparadas.",
+            "Asistente de ayuda basado en palabras clave para explicar calendario, registro de equipos, estados, progreso y mantenimiento."
+          ],
+          "openFile": "index.php",
+          "download": "proyecto_nibarra.zip"
+        },
+        {
+          "name": "Herramienta de replicación de datos",
+          "folderName": "replicador",
+          "semester": "Segundo año – Segundo semestre",
+          "tech": [
+            "PHP",
+            "MySQL"
+          ],
+          "status": "Completado",
+          "printSummary": "Herramienta de administración sincronizada para operar sobre dos servidores MySQL, uno local y otro remoto, desde una sola interfaz.",
+          "printDetails": [
+            "Comprueba ambas conexiones y muestra por separado los errores del servidor local o remoto.",
+            "Detecta las bases de datos existentes en ambos entornos y permite seleccionar únicamente las que comparten.",
+            "Obtiene las tablas comunes, consulta su estructura con DESCRIBE y presenta hasta doscientos registros en una tabla dinámica.",
+            "Genera formularios de inserción y edición a partir de las columnas reales de la tabla seleccionada.",
+            "Ejecuta inserciones, actualizaciones y eliminaciones sobre las dos bases mediante consultas preparadas.",
+            "Agrupa cada operación dentro de transacciones paralelas y revierte los cambios cuando uno de los servidores falla, evitando estados inconsistentes."
+          ],
+          "openFile": "index.php",
+          "download": "replicador.zip"
+        },
+        {
+          "name": "Sucesos y Más – Sistema de gestión y facturación",
+          "folderName": "sucesosymas",
+          "semester": "Segundo año – Segundo semestre",
+          "tech": [
+            "PHP",
+            "MySQL",
+            "FPDF",
+            "HTML",
+            "CSS"
+          ],
+          "status": "Completado",
+          "printSummary": "Plataforma web para gestionar clientes, inventario de materiales, solicitudes, cotizaciones y facturas de una empresa de servicios y ferretería, con vistas diferenciadas para administradores y clientes.",
+          "printDetails": [
+            "Registro e inicio de sesión con contraseñas cifradas y asignación de rol de administrador o cliente.",
+            "Administración de clientes y materiales, incluyendo validación de correos, control de cantidades y costos.",
+            "Creación de cotizaciones por parte del cliente con selección de material, cantidad disponible, cálculo del costo total y estado pendiente.",
+            "Flujo administrativo para aceptar o denegar cotizaciones; las aceptadas se trasladan a solicitudes para su seguimiento.",
+            "Actualización de existencias al procesar solicitudes y control para impedir cantidades negativas.",
+            "Generación y descarga de facturas PDF con FPDF, incluyendo cliente, material, cantidad, costo unitario, subtotal, ITBM y total.",
+            "Canal de contacto donde los clientes envían consultas y los administradores visualizan y marcan mensajes como atendidos.",
+            "Navegación modular para clientes, materiales, servicios, contactos y cotizaciones sobre una base MySQL."
+          ],
+          "openFile": "index.php",
+          "download": "sucesosymas.zip"
+        }
+      ]
+    },
+    {
+      "id": "3_1",
+      "title": "Tercer año – Primer semestre",
+      "description": "Aplicaciones móviles con Flutter y prácticas de desarrollo web seguro con PHP realizadas durante 2026.",
+      "folder": "proyectos/tercer-anio/primer-semestre",
+      "projects": [
+        {
+          "name": "Destinos de Panamá",
+          "folderName": "destinos-panama",
+          "year": "2026",
+          "semester": "Tercer año – Primer semestre",
+          "tech": [
+            "Flutter",
+            "Dart",
+            "Material Design",
+            "Navegación"
+          ],
+          "status": "En desarrollo",
+          "printSummary": "Aplicación móvil de exploración turística que presenta seis destinos de Panamá mediante contenido visual, navegación por pestañas e interacción con favoritos.",
+          "printDetails": [
+            "Modelo de datos propio para almacenar nombre, resumen, descripción extensa, imagen local, imagen remota y color alternativo de cada destino.",
+            "Catálogo de Boquete, Bocas del Toro, Ciudad de Panamá, San Blas, El Valle de Antón y Santa Catalina.",
+            "Pantalla principal con imagen remota destacada, cambio animado de destino y cuadrícula inferior construida con recursos locales.",
+            "Interacciones diferenciadas: toque simple para cambiar la selección y doble toque para abrir la ficha detallada.",
+            "Sistema de favoritos mantenido en memoria, con pantalla exclusiva para consultar y retirar destinos guardados.",
+            "Manejo de carga y error de imágenes mediante indicadores, colores de respaldo e iconos alternativos.",
+            "Navegación inferior entre Inicio, Favoritos y Perfil usando Material Design 3."
+          ],
+          "image": "thumbnail.png",
+          "download": "destinos-panama.zip"
+        },
+        {
+          "name": "Gestión de empleados con API",
+          "folderName": "gestion-empleados-api",
+          "year": "2026",
+          "semester": "Tercer año – Primer semestre",
+          "tech": [
+            "Flutter",
+            "Dart",
+            "REST API",
+            "CRUD",
+            "JSON"
+          ],
+          "status": "En desarrollo",
+          "printSummary": "Herramienta administrativa móvil conectada a DummyJSON para consultar y manipular registros de empleados mediante una API REST.",
+          "printDetails": [
+            "Servicio HTTP separado para operaciones GET, POST, PUT y DELETE sobre la API de usuarios.",
+            "Modelo JSON completo para datos personales, dirección, empresa, información bancaria, dispositivo y otros campos recibidos desde la API.",
+            "Listado de empleados con fotografía, nombre, correo, edad y rol, además de contador de registros.",
+            "Búsqueda en tiempo real por el inicio del nombre y opción para limpiar el filtro.",
+            "Vista de detalle con correo, edad, rol, ciudad y empresa.",
+            "Formulario reutilizable para crear y editar, con validación de nombres, rango de edad y formato de correo.",
+            "Confirmación antes de eliminar y actualización local de la lista, considerando que DummyJSON simula los cambios sin persistirlos.",
+            "Estados de carga, guardado, lista vacía, error de conexión y reintento, adaptados para anchos móviles y amplios."
+          ],
+          "image": "thumbnail.png",
+          "download": "gestion-empleados-api.zip"
+        },
+        {
+          "name": "Belleza Natural – Galería móvil",
+          "folderName": "belleza-natural",
+          "year": "2026",
+          "semester": "Tercer año – Primer semestre",
+          "tech": [
+            "Flutter",
+            "Dart",
+            "Material Design",
+            "Assets"
+          ],
+          "status": "En desarrollo",
+          "printSummary": "Evaluación práctica en Flutter centrada en navegación, composición visual y manejo combinado de recursos locales y remotos dentro de una experiencia móvil.",
+          "printDetails": [
+            "Pantalla de inicio con imagen local principal y dos imágenes remotas seleccionadas aleatoriamente sin repetirse.",
+            "Tarjetas de red con indicador de carga, tratamiento de errores y etiquetas superpuestas sobre degradados.",
+            "Navegación mediante rutas nombradas hacia una galería de naturaleza y un perfil de explorador.",
+            "Galería secundaria que escoge una imagen local aleatoria cada vez que se abre y actualiza las imágenes del inicio al regresar.",
+            "Perfil con avatar, nivel del explorador y galería de recuerdos.",
+            "Barra inferior, botones flotantes, tooltips, botones circulares con respuesta táctil y diseño basado en Material 3."
+          ],
+          "image": "thumbnail.jpg",
+          "download": "belleza-natural.zip"
+        },
+        {
+          "name": "Diseño responsive en Flutter",
+          "folderName": "diseno-responsive-flutter",
+          "year": "2026",
+          "semester": "Tercer año – Primer semestre",
+          "tech": [
+            "Flutter",
+            "Dart",
+            "MediaQuery",
+            "LayoutBuilder"
+          ],
+          "status": "En desarrollo",
+          "printSummary": "Ejercicio de interfaz adaptable que modifica contenido y distribución según el ancho real disponible, demostrando una misma pantalla en móvil, tableta y escritorio.",
+          "printDetails": [
+            "Uso combinado de MediaQuery para obtener dimensiones de pantalla y LayoutBuilder para reaccionar al espacio disponible.",
+            "Modo móvil para anchos menores de 600 píxeles: dos tarjetas distribuidas en una columna.",
+            "Modo tableta entre 600 y 1200 píxeles: cuatro tarjetas en dos columnas.",
+            "Modo escritorio superior a 1200 píxeles: seis tarjetas en tres columnas.",
+            "Cambio automático de color, etiqueta del tipo de dispositivo y cantidad de elementos según el punto de ruptura.",
+            "Cuadrícula dinámica con imágenes locales y tratamiento visual cuando un recurso no está disponible."
+          ],
+          "image": "thumbnail.png",
+          "download": "diseno-responsive-flutter.zip"
+        },
+        {
+          "name": "Prácticas PHP: formularios, POO y seguridad",
+          "folderName": "practicas-php-seguridad",
+          "year": "2026",
+          "semester": "Tercer año – Primer semestre",
+          "tech": [
+            "PHP",
+            "POO",
+            "Sesiones",
+            "Validación",
+            "bcrypt"
+          ],
+          "status": "En desarrollo",
+          "printSummary": "Colección progresiva de ejercicios de PHP que documenta la evolución desde formularios y programación orientada a objetos hasta validación, sesiones y protección básica de aplicaciones web.",
+          "printDetails": [
+            "Formulario de registro de estudiantes y procesamiento de nombre, cédula y correo mediante solicitudes POST.",
+            "Ejercicios de POO con clases Persona, Producto, Dog, Estudiante y Auto para practicar constructores, propiedades públicas y privadas, getters y métodos de comportamiento.",
+            "Formularios separados de su procesador y ejemplos de acceso mediante POST, REQUEST y variables del servidor.",
+            "Sanitización con trim, strip_tags, htmlspecialchars y FILTER_SANITIZE_SPECIAL_CHARS.",
+            "Validación de correo, enteros, decimales y URL mediante filter_var.",
+            "Formulario completo de registro que detecta campos vacíos, HTML incrustado, cédulas o teléfonos no numéricos y correos inválidos antes de presentar resultados seguros.",
+            "Demostración comparativa de una salida vulnerable a XSS y su protección mediante codificación de caracteres.",
+            "Prácticas introductorias sobre ataques SQL y uso de una base de datos de tienda.",
+            "Gestión de sesiones para crear, vaciar y destruir datos asociados al usuario.",
+            "Registro y verificación de contraseñas con bcrypt usando password_hash y password_verify.",
+            "Manejo de excepciones con try, catch y finally para controlar divisiones entre cero."
+          ],
+          "image": "thumbnail.png",
+          "download": "practicas-php-seguridad.zip"
+        }
+      ]
+    },
+    {
+      "id": "otros",
+      "title": "Proyectos personales",
+      "description": "Proyectos personales realizados por curiosidad o práctica.",
+      "folder": "proyectos/otros",
+      "projects": [
+        {
+          "name": "Neon Dodge – Juego móvil",
+          "folderName": "neon-dodge",
+          "semester": "Personal",
+          "tech": [
+            "Flutter",
+            "Dart",
+            "Desarrollo de videojuegos"
+          ],
+          "status": "En desarrollo",
+          "printSummary": "Videojuego móvil en desarrollo reconstruido con Flutter y Dart. Se presenta como proyecto personal de mayor escala y su código completo no se adjunta al portafolio impreso ni descargable debido al tamaño actual del proyecto.",
+          "printDetails": [
+            "Proyecto orientado a una experiencia de juego móvil con identidad visual de neón.",
+            "Desarrollo actual basado en Flutter y Dart, sustituyendo la versión experimental anterior realizada para navegador.",
+            "Incluye trabajo sobre movimiento, obstáculos y sistemas de juego que continúan en evolución.",
+            "Se mantiene marcado como en desarrollo; esta ficha documenta su objetivo y tecnología sin afirmar que se trata de una versión final."
+          ]
+        }
+      ]
+    }
+  ]
+}

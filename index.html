@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jorge Jiménez - Currículum</title>
+
+  <!-- Fuentes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Estilos -->
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar__left">
+      <span class="topbar__logo">JJ</span>
+      <span class="topbar__title">Jorge Jiménez</span>
+    </div>
+    <nav class="topbar__nav">
+      <a href="index.html" class="nav-link nav-link--active">Inicio</a>
+      <a href="projects.html" class="nav-link">Proyectos</a>
+      <button id="theme-toggle" class="theme-toggle" aria-label="Cambiar tema">
+        🌙
+      </button>
+    </nav>
+  </header>
+
+  <main class="layout" id="cv-content">
+    <!-- Columna izquierda -->
+    <aside class="sidebar">
+      <div class="sidebar__profile">
+        <div class="profile-photo-wrapper">
+          <img src="img/perfil.jpg" alt="Foto de Jorge Jiménez" class="profile-photo" />
+        </div>
+        <h1 class="sidebar__name">Jorge Jiménez</h1>
+        <p class="sidebar__role">Estudiante de la UTP</p>
+        <div class="profile-status">
+          <span class="status-dot"></span>
+          Disponible
+        </div>
+      </div>
+
+      <section class="sidebar__section">
+        <h2 class="sidebar__section-title">Contacto</h2>
+        <ul class="sidebar__list">
+          <li>
+            <span class="icon">📞</span>
+            <span>6539-0674</span>
+          </li>
+          <li>
+            <span class="icon">✉️</span>
+            <span>jorgejimn847@gmail.com</span>
+          </li>
+          <li>
+            <span class="icon">🆔</span>
+            <span>4-826-874</span>
+          </li>
+          <li>
+            <span class="icon">📍</span>
+            <span>Residencial Arboleda<br />David, San Pablo Viejo</span>
+          </li>
+        </ul>
+      </section>
+
+      <section class="sidebar__section">
+        <h2 class="sidebar__section-title">Referencias</h2>
+        <ul class="sidebar__list">
+          <li>
+            <strong>Dr. Edwin Saldaña</strong><br />
+            <span>6392-9404</span>
+          </li>
+          <li>
+            <strong>Dra. Karina Chichaco</strong><br />
+            <span>6688-8805</span>
+          </li>
+          <li>
+            <strong>Lic. Antonio Jiménez</strong><br />
+            <span>6703-5829</span>
+          </li>
+        </ul>
+      </section>
+
+      <section class="sidebar__section sidebar__focus">
+        <h2 class="sidebar__section-title">Enfoque profesional</h2>
+        <ul class="sidebar__focus-list">
+          <li>Desarrollo de aplicaciones web y móviles</li>
+          <li>Integración y consumo de API REST</li>
+          <li>Validación, seguridad y bases de datos</li>
+          <li>Interfaces adaptables a distintos dispositivos</li>
+        </ul>
+      </section>
+
+      <div class="sidebar__cta" data-html2canvas-ignore="true">
+        <a href="projects.html" class="btn-primary btn-full">Ver mis proyectos</a>
+        <button id="pdf-btn" class="btn-outline btn-full" type="button">
+          Imprimir / Guardar PDF
+        </button>
+      </div>
+    </aside>
+
+    <!-- Columna derecha -->
+    <section class="content">
+      <section class="card">
+        <h2 class="card__title">Mi perfil profesional</h2>
+        <p>
+          Destaco por mis habilidades y destrezas, así como por mi capacidad para la
+          resolución de problemas, siempre orientado al logro de resultados. Actualmente
+          estudio la Licenciatura en Gestión y Desarrollo de Software en la UTP.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2 class="card__title">Habilidades</h2>
+
+        <div class="skills-grid">
+          <div>
+            <h3 class="card__subtitle">Habilidades blandas</h3>
+            <ul class="tag-list">
+              <li class="tag">Pensamiento crítico</li>
+              <li class="tag">Creatividad</li>
+              <li class="tag">Comunicación efectiva</li>
+              <li class="tag">Resolución de problemas</li>
+              <li class="tag">Adaptabilidad</li>
+              <li class="tag">Empatía</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="card__subtitle">Habilidades técnicas</h3>
+            <ul class="tag-list">
+              <li class="tag">Inglés intermedio</li>
+              <li class="tag">Java</li>
+              <li class="tag">C++</li>
+              <li class="tag">Python</li>
+              <li class="tag">Flutter</li>
+              <li class="tag">Dart</li>
+              <li class="tag">PHP</li>
+              <li class="tag">MySQL</li>
+              <li class="tag">JavaScript</li>
+              <li class="tag">Excel</li>
+              <li class="tag">PowerPoint</li>
+              <li class="tag">Análisis de datos</li>
+              <li class="tag">Gestión de proyectos</li>
+              <li class="tag">Redacción</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2 class="card__title">Educación</h2>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-year">2016</div>
+            <div class="timeline-content">
+              <h3>Educación Primaria</h3>
+              <p>Escuela San Vicente de Bugaba</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-year">2018</div>
+            <div class="timeline-content">
+              <h3>Certificación expedida por DynEd International</h3>
+              <p>Common European Framework of Reference for Languages</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-year">2022</div>
+            <div class="timeline-content">
+              <h3>Practica profesional en la Universidad Autonoma de Chiriquí</h3>
+              <p>Dirección de Planificación y Presupuesto<br />Actualización de la base de datos</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-year">2022</div>
+            <div class="timeline-content">
+              <h3>Educación Secundaria</h3>
+              <p>Colegio Adventista Bilingüe de David</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-year">2025</div>
+            <div class="timeline-content">
+              <h3>Lic. en Gestión y Desarrollo de Software</h3>
+              <p>Universidad Tecnológica de Panamá<br />Centro Regional Universitario de David</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-year">2025</div>
+            <div class="timeline-content">
+              <h3>Curso de Inglés - Nivel Intermedio</h3>
+              <p>INADEH</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="card featured-projects">
+        <h2 class="card__title">Proyectos destacados</h2>
+        <div class="featured-projects__grid">
+          <article class="featured-project">
+            <div class="featured-project__heading">
+              <h3>Gestión de empleados con API</h3>
+              <span>Flutter · REST</span>
+            </div>
+            <p>Aplicación móvil con búsqueda, operaciones CRUD, formularios validados y manejo de estados de carga y error.</p>
+          </article>
+
+          <article class="featured-project">
+            <div class="featured-project__heading">
+              <h3>Sucesos y Más</h3>
+              <span>PHP · MySQL · FPDF</span>
+            </div>
+            <p>Sistema web para clientes, materiales, cotizaciones, servicios de courier y generación de facturas PDF.</p>
+          </article>
+
+          <article class="featured-project">
+            <div class="featured-project__heading">
+              <h3>Neon Dodge</h3>
+              <span>Flutter · Dart</span>
+            </div>
+            <p>Juego móvil en desarrollo con estética neón, movimiento, obstáculos y sistemas de juego construidos en Flutter.</p>
+          </article>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <section id="print-projects" class="print-projects" aria-label="Anexo de proyectos">
+    <header class="print-projects__cover">
+      <p class="print-projects__eyebrow">Portafolio académico</p>
+      <h2>Proyectos</h2>
+      <p>
+        Trabajos desarrollados durante la formación en Gestión y Desarrollo de
+        Software, presentados desde el periodo más reciente hasta el primero.
+      </p>
+    </header>
+    <div id="print-projects-content" class="print-projects__content">
+      <p class="print-projects__loading">Preparando el listado de proyectos...</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Jorge Jiménez · Portafolio</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

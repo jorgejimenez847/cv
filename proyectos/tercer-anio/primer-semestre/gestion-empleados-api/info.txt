@@ -1,0 +1,1 @@
+Aplicacion Flutter de gestion de empleados conectada a DummyJSON mediante una API REST. Permite consultar, buscar, agregar, editar y eliminar registros, con formularios validados, manejo de errores y estados de carga.

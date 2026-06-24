@@ -1,0 +1,1 @@
+Aplicacion movil desarrollada con Flutter para explorar destinos turisticos de Panama. Incluye navegacion por pestañas, galeria con imagenes locales y remotas, seleccion de favoritos, fichas detalladas y estados interactivos.

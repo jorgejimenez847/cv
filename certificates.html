@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jorge Jiménez – Certificados</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="certificates-page">
+  <header class="topbar">
+    <div class="topbar__left">
+      <span class="topbar__logo">JJ</span>
+      <span class="topbar__title">Jorge Jiménez</span>
+    </div>
+    <nav class="topbar__nav">
+      <a href="index.html" class="nav-link">Inicio</a>
+      <a href="projects.html" class="nav-link">Proyectos</a>
+      <a href="certificates.html" class="nav-link nav-link--active">Certificados</a>
+      <button id="theme-toggle" class="theme-toggle" aria-label="Cambiar tema">
+        🌙
+      </button>
+    </nav>
+  </header>
+
+  <main class="certificates-layout">
+    <section class="certificates-header">
+      <p class="certificates-header__eyebrow">Formación complementaria</p>
+      <h1>Certificados</h1>
+      <p>
+        Credenciales obtenidas durante mi formación académica y técnica. Cada certificado
+        puede consultarse como imagen y descargarse en su formato PDF original.
+      </p>
+    </section>
+
+    <section class="certificates-grid" aria-label="Listado de certificados">
+      <article class="certificate-entry">
+        <div class="certificate-entry__heading">
+          <div>
+            <p class="certificate-entry__category">MoureDev · BIG school</p>
+            <h2>Iniciación al Desarrollo con IA</h2>
+            <p class="certificate-entry__meta">
+              Certificado de asistencia · 4 horas · 2 de octubre de 2026
+            </p>
+          </div>
+          <span class="certificate-entry__year">2026</span>
+        </div>
+
+        <figure class="certificate-entry__document">
+          <img
+            src="certificados/iniciacion-desarrollo-con-ia/iniciacion-desarrollo-con-ia-jorge-jimenez.png"
+            alt="Certificado de Iniciación al Desarrollo con IA otorgado a Jorge Jiménez"
+            width="2200"
+            height="1700"
+          />
+        </figure>
+
+        <div class="certificate-entry__footer">
+          <p>Certificado de asistencia al curso gratuito de iniciación al desarrollo con inteligencia artificial.</p>
+          <a
+            class="btn-primary certificate-action"
+            href="certificados/iniciacion-desarrollo-con-ia/iniciacion-desarrollo-con-ia-jorge-jimenez.pdf"
+            download
+          >
+            Descargar certificado (PDF)
+          </a>
+        </div>
+      </article>
+
+      <article class="certificate-entry">
+        <div class="certificate-entry__heading">
+          <div>
+            <p class="certificate-entry__category">Cisco Networking Academy</p>
+            <h2>Fundamentos de Linux</h2>
+            <p class="certificate-entry__meta">
+              UTP - Centro Regional de Chiriquí · 29 de septiembre de 2026
+            </p>
+          </div>
+          <span class="certificate-entry__year">2026</span>
+        </div>
+
+        <figure class="certificate-entry__document">
+          <img
+            src="certificados/fundamentos-de-linux/fundamentos-de-linux-jorge-jimenez.png"
+            alt="Certificado de Fundamentos de Linux otorgado a Jorge Jiménez"
+            width="2200"
+            height="1490"
+          />
+        </figure>
+
+        <div class="certificate-entry__footer">
+          <p>Certificación emitida por completar satisfactoriamente el curso Fundamentos de Linux.</p>
+          <a
+            class="btn-primary certificate-action"
+            href="certificados/fundamentos-de-linux/fundamentos-de-linux-jorge-jimenez.pdf"
+            download
+          >
+            Descargar certificado (PDF)
+          </a>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Jorge Jiménez · Portafolio</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -40,7 +40,7 @@ if (pdfButton) {
   pdfButton.addEventListener("click", async () => {
     const originalText = pdfButton.textContent;
     pdfButton.disabled = true;
-    pdfButton.textContent = "Preparando proyectos...";
+    pdfButton.textContent = "Preparando portafolio...";
 
     try {
       await projectAppendixReady;

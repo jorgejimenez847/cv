@@ -57,10 +57,12 @@ function createGroupSection(container, group) {
     body.appendChild(desc);
   }
 
-  const list = document.createElement("div");
-  list.className = "project-list";
-
   const projects = Array.isArray(group.projects) ? group.projects : [];
+  const list = document.createElement("div");
+  list.className = projects.some((project) => project.gallery)
+    ? "project-list project-list--with-galleries"
+    : "project-list";
+
   projects.forEach((proj) => {
     const card = createProjectCard(group.folder, proj);
     list.appendChild(card);
@@ -99,7 +101,9 @@ function createProjectCard(baseFolder, proj) {
   const projectPath = `${baseFolder}/${proj.folderName || ""}`.replace(/\/+$/, "");
 
   // Imagen opcional
-  if (proj.image) {
+  if (proj.gallery) {
+    card.appendChild(createProjectPreview(projectPath, proj));
+  } else if (proj.image) {
     const img = document.createElement("img");
     img.className = "project-card__thumb";
     img.src = `${projectPath}/${proj.image}`;
@@ -138,7 +142,7 @@ function createProjectCard(baseFolder, proj) {
     previewLink.textContent = "Ver en navegador";
     linksWrapper.appendChild(previewLink);
   }
-  // 🔹 Resto de proyectos → solo botón de descarga (.zip)
+  // Descargas disponibles según el proyecto.
   else if (proj.download) {
     const isFullUrl = /^https?:\/\//i.test(proj.download);
     const href = isFullUrl ? proj.download : `${projectPath}/${proj.download}`;
@@ -146,7 +150,7 @@ function createProjectCard(baseFolder, proj) {
     const downloadLink = document.createElement("a");
     downloadLink.href = href;
     downloadLink.className = "project-card__link";
-    downloadLink.textContent = "Descargar proyecto (.zip)";
+    downloadLink.textContent = proj.downloadLabel || "Descargar proyecto (.zip)";
 
     if (!isFullUrl) {
       downloadLink.setAttribute("download", "");
@@ -167,6 +171,11 @@ function createProjectCard(baseFolder, proj) {
     card.appendChild(tagsWrapper);
   }
   card.appendChild(linksWrapper);
+
+  if (proj.description) {
+    desc.textContent = proj.description;
+    return card;
+  }
 
   // Cargar info.txt
   const infoUrl = `${projectPath}/info.txt`;

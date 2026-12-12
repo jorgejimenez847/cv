@@ -447,6 +447,99 @@
       ]
     },
     {
+      "id": "3_2",
+      "title": "Tercer año – Segundo semestre",
+      "description": "Proyectos de Sistemas Operativos y Desarrollo de Software del segundo semestre de 2026.",
+      "folder": "proyectos/tercer-anio/segundo-semestre",
+      "projects": [
+        {
+          "name": "Apache2 y Samba en una red virtual",
+          "folderName": "apache2-samba",
+          "semester": "Sistemas Operativos",
+          "year": "2026",
+          "status": "Completado",
+          "description": "Configuré Ubuntu Server, Apache2 y Samba en VirtualBox. El servidor web publica Explora Panamá desde una carpeta compartida y las pruebas desde Windows y Ubuntu comprueban los permisos de acceso.",
+          "printSummary": "Proyecto grupal de Sistemas Operativos. Configuré los servicios en Ubuntu Server y conecté Apache2 con el servidor Samba para publicar Explora Panamá desde un recurso compartido.",
+          "printDetails": [
+            "Montaje CIFS de solo lectura para que Apache publique el contenido almacenado en Samba.",
+            "Pruebas desde Windows y Ubuntu para comprobar acceso completo, lectura restringida y escritura denegada."
+          ],
+          "tech": ["VirtualBox", "Ubuntu Server", "Apache2", "Samba", "CIFS", "ACL"],
+          "download": "informe-tecnico-publico.pdf",
+          "downloadLabel": "Descargar informe (PDF)",
+          "gallery": {
+            "autoplay": true,
+            "groups": [
+              {
+                "label": "Evidencias",
+                "images": [
+                  { "file": "portal.png", "caption": "Explora Panamá publicado con Apache2." },
+                  { "file": "topologia.png", "caption": "Topología del laboratorio con servidores y clientes." },
+                  { "file": "recurso-compartido.png", "caption": "Recurso compartido de Samba abierto en Windows." },
+                  { "file": "permiso-denegado.png", "caption": "Ubuntu bloquea la escritura para una cuenta de solo lectura." }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Third Cut – Reservas y gestión de barbería",
+          "folderName": "third-cut",
+          "semester": "Desarrollo de Software",
+          "year": "2026",
+          "description": "Aplicación web que conecta las reservas de clientes con la agenda de los barberos y la operación de la barbería. La galería recorre el proceso de reserva, la atención de citas y las herramientas de administración.",
+          "printSummary": "Sistema web para reservar citas y gestionar una barbería. Reúne el flujo del cliente, la agenda de los barberos y la administración de reservas, inventario y comisiones.",
+          "printDetails": [
+            "Cliente: catálogo, disponibilidad, resumen de reserva, historial y preferencias.",
+            "Barbero: agenda, seguimiento de citas, horarios, comisiones y reseñas.",
+            "Administración: gestión de reservas, bloqueos de horario, servicios, inventario, liquidaciones, cupones y estadísticas."
+          ],
+          "tech": ["Aplicación web", "Gestión de reservas", "Perfiles por rol"],
+          "gallery": {
+            "groups": [
+              {
+                "label": "Cliente",
+                "images": [
+                  { "file": "cliente/01_inicio.png", "caption": "Portada de Third Cut." },
+                  { "file": "cliente/02_servicios.png", "caption": "Catálogo de servicios, precios y duración." },
+                  { "file": "cliente/03_barberos.png", "caption": "Selección de barbero y consulta de horarios." },
+                  { "file": "cliente/05_disponibilidad.png", "caption": "Horarios disponibles por barbero y fecha." },
+                  { "file": "cliente/09_resumen_de_reserva.png", "caption": "Resumen de la reserva antes del pago." },
+                  { "file": "cliente/07_reserva_confirmada.png", "caption": "Confirmación de la reserva y acceso al comprobante." },
+                  { "file": "cliente/04_panel_cliente.png", "caption": "Panel del cliente con las próximas citas." },
+                  { "file": "cliente/06_mis_reservas.png", "caption": "Historial y estado de las reservas." },
+                  { "file": "cliente/08_preferencias.png", "caption": "Servicios y barberos favoritos." }
+                ]
+              },
+              {
+                "label": "Barbero",
+                "images": [
+                  { "file": "barbero/01_agenda.png", "caption": "Agenda del barbero con filtros de citas." },
+                  { "file": "barbero/02_atencion_de_cita.png", "caption": "Registro de llegada y cambio de estado de la cita." },
+                  { "file": "barbero/03_perfil_y_horarios.png", "caption": "Perfil profesional, servicios asignados y horarios." },
+                  { "file": "barbero/04_comisiones.png", "caption": "Comisiones pendientes y liquidadas." },
+                  { "file": "barbero/05_resenas.png", "caption": "Reseñas recibidas después de las citas." }
+                ]
+              },
+              {
+                "label": "Administración",
+                "images": [
+                  { "file": "admin/01_panel_administrativo.png", "caption": "Panel de actividad de la barbería." },
+                  { "file": "admin/02_gestion_reservas.png", "caption": "Gestión de reservas por estado, servicio y barbero." },
+                  { "file": "admin/03_horarios_y_bloqueos.png", "caption": "Configuración de turnos, bloqueos y ausencias." },
+                  { "file": "admin/04_perfil_y_servicios.png", "caption": "Edición del perfil y los servicios de un barbero." },
+                  { "file": "admin/05_inventario.png", "caption": "Control de insumos, existencias y movimientos." },
+                  { "file": "admin/06_comisiones.png", "caption": "Seguimiento y liquidación de comisiones." },
+                  { "file": "admin/07_cupones.png", "caption": "Gestión de cupones y condiciones de uso." },
+                  { "file": "admin/08_estadisticas.png", "caption": "Estadísticas de reservas y pagos confirmados." }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
       "id": "otros",
       "title": "Proyectos personales",
       "description": "Proyectos personales realizados por curiosidad o práctica.",

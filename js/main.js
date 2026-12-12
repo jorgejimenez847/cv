@@ -44,6 +44,8 @@ if (pdfButton) {
 
     try {
       await projectAppendixReady;
+      await Promise.all([...document.querySelectorAll(".print-project-entry__image")]
+        .map((image) => image.decode().catch(() => {})));
       window.print();
     } finally {
       pdfButton.disabled = false;
@@ -111,12 +113,15 @@ async function buildProjectAppendix(container) {
         const period = document.createElement("span");
         period.textContent = [project.year, project.semester].filter(Boolean).join(" · ");
 
-        const status = document.createElement("span");
-        status.className = project.status === "Completado"
-          ? "print-project-entry__status print-project-entry__status--complete"
-          : "print-project-entry__status";
-        status.textContent = project.status || "Sin estado";
-        meta.append(period, status);
+        meta.append(period);
+        if (project.status) {
+          const status = document.createElement("span");
+          status.className = project.status === "Completado"
+            ? "print-project-entry__status print-project-entry__status--complete"
+            : "print-project-entry__status";
+          status.textContent = project.status;
+          meta.append(status);
+        }
 
         const description = document.createElement("p");
         description.className = "print-project-entry__description";
@@ -124,6 +129,15 @@ async function buildProjectAppendix(container) {
           || await loadProjectDescription(projectPath);
 
         card.append(cardHeader, meta, description);
+
+        if (project.gallery) {
+          const cover = project.gallery.groups[0].images[0];
+          const image = document.createElement("img");
+          image.className = "print-project-entry__image";
+          image.src = `${projectPath}/${cover.file}`;
+          image.alt = cover.caption;
+          card.append(image);
+        }
 
         if (Array.isArray(project.printDetails) && project.printDetails.length) {
           const detailsTitle = document.createElement("h5");
